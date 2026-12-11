@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aakash | Web Development Internship - Task 3</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="nav-bar">
+      <span class="logo">Aakash<span class="dot">.</span></span>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#quiz">Quiz</a>
+        <a href="#joke">Joke API</a>
+        <a href="#devices">Responsive</a>
+      </nav>
+    </div>
+    <div class="hero">
+      <h1>Task 3: Advanced Styling &amp; JavaScript</h1>
+      <p>ApexPlanet Software Pvt. Ltd. | Web Development Internship</p>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Interactive quiz -->
+    <section id="quiz" class="section">
+      <h2>Interactive Web Quiz</h2>
+      <div class="panel">
+        <div id="quizStart" class="center">
+          <p>Test your knowledge of HTML, CSS and JavaScript with 6 questions.</p>
+          <button type="button" id="startBtn" class="btn">Start Quiz</button>
+        </div>
+
+        <div id="quizBox" hidden>
+          <div class="quiz-top">
+            <span id="qCounter">Question 1 of 6</span>
+            <span id="qScore">Score: 0</span>
+          </div>
+          <div class="progress" aria-hidden="true"><div id="progressBar"></div></div>
+          <h3 id="qText"></h3>
+          <div id="options" class="options"></div>
+          <p id="feedback" class="feedback" role="status"></p>
+          <button type="button" id="nextBtn" class="btn" hidden>Next Question</button>
+        </div>
+
+        <div id="quizResult" class="center" hidden>
+          <h3>Quiz Complete! 🎉</h3>
+          <p class="big-score" id="finalScore"></p>
+          <p id="resultMsg"></p>
+          <button type="button" id="restartBtn" class="btn">Try Again</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Fetch data from a public API -->
+    <section id="joke" class="section">
+      <h2>Random Joke (fetched from an API)</h2>
+      <div class="panel center">
+        <div id="jokeBox" class="joke-box" aria-live="polite">
+          <p class="muted">Click the button to load a joke.</p>
+        </div>
+        <button type="button" id="jokeBtn" class="btn">Get a Joke</button>
+      </div>
+    </section>
+
+    <!-- 3. Responsive design demo -->
+    <section id="devices" class="section">
+      <h2>Responsive Design</h2>
+      <p class="intro">Resize the browser window. The layout, font sizes and spacing change for each device.</p>
+      <div class="device-grid">
+        <article class="device card"><span class="icon">📱</span><h3>Mobile</h3><p>Up to 600px<br>1 column</p></article>
+        <article class="device card"><span class="icon">📟</span><h3>Tablet</h3><p>601px to 900px<br>2 columns</p></article>
+        <article class="device card"><span class="icon">💻</span><h3>Desktop</h3><p>Above 900px<br>3 columns</p></article>
+      </div>
+      <p class="current-device">Current layout: <strong id="layoutName"></strong></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Aakash | Built for ApexPlanet Internship Program</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
